@@ -1,3 +1,8 @@
+<<<<<<< HEAD
 Hello sneha learning Git
 this is feature2 branch
+=======
+This is new change from feature2
+>>>>>>> feature2
+Added from feature3
 
